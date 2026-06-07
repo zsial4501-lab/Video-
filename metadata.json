@@ -1,0 +1,11 @@
+{
+  "name": "Remix: NexStream",
+  "description": "Premium AI social platform featuring short videos, intelligent chat, live streaming, and advanced creative tools with creator monetization.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
